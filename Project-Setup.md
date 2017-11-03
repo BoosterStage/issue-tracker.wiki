@@ -1,12 +1,10 @@
-# 1. Project Setup
-
-## DIY
+# DIY
 
 If you have Rails already installed setup, you’re good to go. Make sure your gems are up to date and you’re running at least Ruby 2.2 and have the Rails 5.1 gem installed. 
 
 Generate a new project by running `rails new issue-tracker` in your terminal. 
 
-## Cloud9
+# Cloud9
 
 Unless you've already got a Ruby on Rails environment set up on your computer, the easiest way to get started is to use Cloud9. Just go to https://c9.io/ and sign up for a new account. 
 
