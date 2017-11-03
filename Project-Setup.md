@@ -10,16 +10,22 @@ Unless you've already got a Ruby on Rails environment set up on your computer, t
 
 > Be aware that, even though the account is free, they do ask for a credit card. 
 
-## Clone the working app
+## Clone the finished app
 
 If you'd like to take a look at the code behind the finished app you can clone our repository into your own workspace. 
 
 1. Go to https://c9.io/boosterstage
-2. Click "Clone"
+2. Click "Clone" under "issue-tracker"
+3. Click "Create workspace"
+
+## Quick start
+
+1. Go to https://c9.io/boosterstage
+2. Click "Clone" under "rails-5"
 3. Click "Create workspace"
 
 
-## Start a new app
+## Start a new app from scratch on Cloud9
 
 1. Login to Cloud9
 2. Click “Create a new workspace”
